@@ -28,7 +28,9 @@ Tradeoff: conflict checks use **exact time string equality**, not overlapping du
 
 ## Architecture (UML)
 
-Source diagram (paste into [Mermaid Live Editor](https://mermaid.live) to export `uml_final.png` for submissions): `uml_final.mmd`.
+**Submitted diagram:** `uml_final.png` (class relationships for Owner, Pet, Task, Scheduler).
+
+**Editable source:** `uml_final.mmd` — open in [Mermaid Live Editor](https://mermaid.live) if you need to tweak the diagram and re-export a PNG.
 
 ```mermaid
 classDiagram
@@ -74,3 +76,5 @@ Add a screenshot of your running app to your course assets folder, then embed it
 | `app.py` | Streamlit front end |
 | `tests/test_pawpal.py` | `pytest` suite |
 | `reflection.md` | Design + AI collaboration notes |
+| `uml_final.png` | Final UML image (rubric) |
+| `uml_final.mmd` | Mermaid source for the same diagram |
