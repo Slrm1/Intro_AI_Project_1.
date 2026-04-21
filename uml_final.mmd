@@ -1,0 +1,34 @@
+classDiagram
+    class Owner {
+        +str name
+        +dict pets
+        +add_pet(Pet)
+        +get_pet(str) Pet
+        +all_pets() list~Pet~
+    }
+    class Pet {
+        +str name
+        +str species
+        +list tasks
+        +add_task(Task)
+    }
+    class Task {
+        +str description
+        +str time
+        +Frequency frequency
+        +bool completed
+        +date due_date
+        +mark_complete()
+    }
+    class Scheduler {
+        +Owner owner
+        +iter_tasks()
+        +tasks_for_day(date)
+        +sort_by_time(list)
+        +filter_tasks(list)
+        +detect_conflicts(list)
+        +complete_task(Pet, Task)
+    }
+    Owner "1" --> "*" Pet : owns
+    Pet "1" --> "*" Task : has
+    Scheduler --> Owner : coordinates
